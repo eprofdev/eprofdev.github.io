@@ -1,0 +1,84 @@
+{
+ "v": 1,
+ "note": "EW Connect: the Saudi government sites, synced by the app in the background. domains: added to the Saudi set (resolved, pinned and sent direct like gov.sa). hosts: names hosted inside the Kingdom, answered at once with these addresses (no lookup, no cache); the app still checks them and replaces any that stop opening. dns: a site's own resolver (google with the Saudi subnet / cloudflare / alibaba), asked before the usual chain.",
+ "domains": [
+  "absher.sa",
+  "nafath.sa",
+  "najiz.sa",
+  "madrasati.sa",
+  "qiwa.sa",
+  "ejar.sa",
+  "sehhaty.sa",
+  "muqeem.sa",
+  "mudad.com.sa",
+  "tawakkalna.sa",
+  "elm.sa",
+  "nic.sa"
+ ],
+ "hosts": {
+  "absher.sa": [
+   "193.47.102.45"
+  ],
+  "www.absher.sa": [
+   "193.47.102.45"
+  ],
+  "iam.gov.sa": [
+   "78.93.109.21"
+  ],
+  "www.iam.gov.sa": [
+   "78.93.109.21"
+  ],
+  "nafath.api.elm.sa": [
+   "195.170.180.19"
+  ],
+  "bog.gov.sa": [
+   "66.9.137.142"
+  ],
+  "www.bog.gov.sa": [
+   "66.9.137.142"
+  ],
+  "moj.gov.sa": [
+   "87.101.236.183"
+  ],
+  "www.moj.gov.sa": [
+   "87.101.236.183"
+  ],
+  "najiz.sa": [
+   "5.149.133.145"
+  ],
+  "www.najiz.sa": [
+   "5.149.133.145"
+  ],
+  "noor.moe.gov.sa": [
+   "95.177.155.232",
+   "46.49.187.232"
+  ],
+  "tawakkalna.sdaia.gov.sa": [
+   "78.93.109.200"
+  ],
+  "www.moh.gov.sa": [
+   "134.239.12.134"
+  ],
+  "www.zatca.gov.sa": [
+   "185.117.129.164",
+   "185.117.128.164"
+  ],
+  "www.gosi.gov.sa": [
+   "128.127.208.8",
+   "82.147.220.80"
+  ],
+  "qiwa.sa": [
+   "95.177.151.155"
+  ],
+  "www.qiwa.sa": [
+   "95.177.151.155"
+  ]
+ },
+ "dns": {
+  "madrasati.sa": "google",
+  "ejar.sa": "cloudflare",
+  "sehhaty.sa": "cloudflare",
+  "hrsd.gov.sa": "cloudflare",
+  "my.gov.sa": "cloudflare"
+ }
+}
